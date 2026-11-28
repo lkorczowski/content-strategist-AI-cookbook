@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-27",
+ "maj": "2026-11-28",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -38,8 +38,12 @@
    "r": "Pas sans l’avis de Louis. Souvent, l’outil fait déjà ce que ta routine du matin et tes compétences (skills) Everest font. N’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte : Instagram peut le bloquer. Envoie le lien à Louis, il regarde."
   },
   {
-   "q": "Mon assistant ne peut pas télécharger ou envoyer de fichiers",
-   "r": "Vérifie que ton dossier Téléchargements est relié au projet Everest (en plus du dossier Claude). Avec Chrome, c’est ce qui débloque le plus de choses."
+   "q": "Mon assistant ne peut pas envoyer mes photos (Instagram, formulaire) ou télécharger un fichier",
+   "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que le dossier où elles sont (Téléchargements, ou ton dossier Claude) est bien relié au projet Everest, puis réessaie. Sinon, il prépare le texte et les photos, tu publies toi-même, et il note le blocage dans pilotage/demandes.md."
+  },
+  {
+   "q": "Comment faire ressortir mon site sur Google ?",
+   "r": "Fais une page par service et cite les villes où tu interviens, dans les titres et les textes : chaque page peut sortir sur sa propre recherche. Mets ton téléphone en haut et en bas de chaque page. Partage le lien dans le groupe WhatsApp : les autres Illuminés te font leurs retours."
   },
   {
    "q": "Mon site a été fait par une agence, je le corrige avec Claude ?",
@@ -54,16 +58,12 @@
    "r": "L’assistant travaille sur l’ordinateur : s’il est éteint ou en veille, rien ne part et ses tâches planifiées attendent. Laisse-le allumé et branché. Demande à ton assistant, depuis l’onglet Code, de régler l’ordinateur pour qu’il ne se mette plus en veille sur secteur, même capot fermé."
   },
   {
-   "q": "Claude prend le contrôle de mon écran ou ouvre GitHub Desktop",
-   "r": "Il lui manque un terminal. Dis à ton assistant « vérifie mon installation » : il passe par l’onglet Code de l’appli Claude, ou te demande un seul clic droit sur le script de sauvegarde. Ensuite, au quotidien, ton assistant écrit dans ton dossier et la sauvegarde part toute seule. Tu peux désinstaller GitHub Desktop."
-  },
-  {
-   "q": "La sauvegarde semble arrêtée, ou Claude dit que GitHub n’est pas connecté",
-   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il regarde la dernière sauvegarde et la relance. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée. S’il n’y arrive pas, il le note dans pilotage/demandes.md pour Louis."
+   "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, ou GitHub « non connecté »",
+   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée."
   },
   {
    "q": "Une fenêtre s’ouvre toute seule toutes les 10 minutes sur mon PC",
-   "r": "C’est la sauvegarde automatique de ton dossier : elle marche. Sur Windows, la fenêtre s’affiche encore chez certains, Louis la rend invisible à distance. En attendant, laisse-la faire et dis-le dans le groupe si elle te gêne pour travailler."
+   "r": "C’est la sauvegarde automatique de ton dossier : elle marche. Louis l’a rendue invisible sur tous les PC Windows : la mise à jour arrive toute seule, tu n’as rien à faire. Si la fenêtre revient après, ouvre l’onglet Code et colle : « Lance systeme\\sync\\masquer-fenetre-windows.ps1 avec PowerShell, puis vérifie qu’une sauvegarde part dans les 10 minutes. »"
   },
   {
    "q": "Ma tâche planifiée tourne, mais elle ne fait rien ou n’enregistre rien",
