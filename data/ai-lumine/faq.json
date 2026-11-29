@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-11-29",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -8,6 +8,10 @@
   {
    "q": "Mon assistant s’arrête dès qu’il bloque",
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
+  },
+  {
+   "q": "J’atteins vite les limites de Claude, ou il bloque sur les PDF et les Google Docs",
+   "r": "Les PDF, Google Docs et Google Sheets sont lourds : Claude les relit en entier à chaque fois, ce qui use ta limite. Dis à ton assistant : « lis le document une seule fois, fais-en une fiche texte de travail dans mon dossier, et ne travaille plus que sur cette fiche ». Le document final se crée sur Drive seulement à la fin."
   },
   {
    "q": "Dictée ou appel vocal : lequel utiliser ?",
@@ -20,10 +24,6 @@
   {
    "q": "J’ai fini mes devoirs, et maintenant ?",
    "r": "Bravo. Dis-le dans le groupe WhatsApp ou à Louis : il t’envoie les devoirs suivants. En attendant, demande à ton assistant ce qu’il pourrait faire à ta place chaque semaine."
-  },
-  {
-   "q": "Mon assistant bloque ou s’arrête sur les PDF et les Google Docs",
-   "r": "Ce sont des formats lourds pour Claude et ils usent vite ta limite. Demande-lui de travailler dans un fichier texte de ton dossier Everest (.md), puis de créer le document final sur Drive seulement à la fin."
   },
   {
    "q": "Quand a lieu l’appel de groupe ?",
@@ -63,7 +63,7 @@
   },
   {
    "q": "Une fenêtre s’ouvre toute seule toutes les 10 minutes sur mon PC",
-   "r": "C’est la sauvegarde automatique de ton dossier : elle marche. Louis l’a rendue invisible sur tous les PC Windows : la mise à jour arrive toute seule, tu n’as rien à faire. Si la fenêtre revient après, ouvre l’onglet Code et colle : « Lance systeme\\sync\\masquer-fenetre-windows.ps1 avec PowerShell, puis vérifie qu’une sauvegarde part dans les 10 minutes. »"
+   "r": "C’est la sauvegarde automatique de ton dossier : elle marche, tu peux l’ignorer. Louis prépare la mise à jour qui la rend invisible ; elle arrivera toute seule dans ton dossier. Pour savoir si elle est là, demande à ton assistant si le fichier systeme\\sync\\masquer-fenetre-windows.ps1 existe : si oui, ouvre l’onglet Code et colle « Lance ce fichier avec PowerShell, puis vérifie qu’une sauvegarde part dans les 10 minutes »."
   },
   {
    "q": "Ma tâche planifiée tourne, mais elle ne fait rien ou n’enregistre rien",
