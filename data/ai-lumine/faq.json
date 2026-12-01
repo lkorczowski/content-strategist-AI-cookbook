@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -42,6 +42,10 @@
    "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que leur dossier est relié au projet Everest. Sur Drive, il ne peut renommer ou déplacer que les fichiers qu’il a créés lui-même : il te donne la liste des nouveaux noms et tu renommes toi-même."
   },
   {
+   "q": "L’installation d’un skill ou d’un outil bloque (erreur 403, site « hors liste autorisée »)",
+   "r": "Claude ne peut télécharger que depuis une liste de sites autorisés, par exemple pypi.org peut être refusé. Ne cherche pas à contourner : ton assistant note le message exact dans pilotage/demandes.md (ou une issue), et Louis te dit quel site ajouter dans les paramètres de Claude, rubrique Capacités. En attendant, ton assistant fait toutes les autres étapes."
+  },
+  {
    "q": "Comment faire ressortir mon site sur Google ?",
    "r": "Fais une page par service et cite les villes où tu interviens, dans les titres et les textes : chaque page peut sortir sur sa propre recherche. Mets ton téléphone en haut et en bas de chaque page. Partage le lien dans le groupe WhatsApp : les autres Illuminés te font leurs retours."
   },
@@ -51,7 +55,7 @@
   },
   {
    "q": "Ma fiche Google (pour les avis) est créée mais « non visible publiquement »",
-   "r": "Google doit d’abord la valider, ce qui peut prendre plusieurs jours (jusqu’à 5 jours d’après Google). En attendant, complète la fiche (activité, zone, horaires, photos) et ne la recrée pas. Toujours rien après une semaine : dis-le dans le groupe ou à Louis."
+   "r": "Google doit d’abord la valider, ce qui peut prendre plusieurs jours (jusqu’à 5 jours d’après Google). S’il te demande une vidéo de vérification, filme-la et envoie-la : la validation suit en général en quelques jours. En attendant, complète la fiche (activité, zone, horaires, photos) et ne la recrée pas. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis."
   },
   {
    "q": "Mon ordinateur portable n’est pas toujours allumé",
@@ -66,8 +70,8 @@
    "r": "C’est la sauvegarde automatique de ton dossier. La correction qui la rend invisible est arrivée le 30/11 (système 1.6.2) : allume ton PC et laisse-le tourner, elle s’installe toute seule. Si la fenêtre revient, dis à ton assistant, depuis l’onglet Code : « lance le correctif de la fenêtre de synchro », puis préviens Louis."
   },
   {
-   "q": "Ma tâche planifiée tourne, mais elle ne fait rien ou n’enregistre rien",
-   "r": "Demande à ton assistant de la recréer depuis une conversation où ton dossier est bien relié, en une seule version, puis de la lancer une fois devant toi. Vérifie qu’elle a écrit dans ton dossier. Si elle ne fait toujours rien, il note le message exact dans pilotage/demandes.md pour Louis."
+   "q": "Ma tâche planifiée tourne, mais elle ne fait rien, n’enregistre rien ou dit « repository not enabled »",
+   "r": "Demande à ton assistant de la recréer depuis une conversation où ton dossier est bien relié (le message « repository not enabled for this session » veut dire que la tâche a été créée sans ton dossier), en une seule version, puis de la lancer une fois devant toi. Vérifie qu’elle a écrit dans ton dossier. Si elle ne fait toujours rien, il note le message exact dans pilotage/demandes.md pour Louis."
   },
   {
    "q": "Ma synchro a effacé des lignes que mon assistant avait écrites",
@@ -78,12 +82,8 @@
    "r": "Demande à ton assistant de joindre le logo comme image intégrée dans chaque brouillon, pas comme un lien, puis de te faire un brouillon test. Quand elle te plaît, colle-la toi-même dans Gmail (Paramètres, Signature) et dans ton logiciel de devis : Claude n’a pas accès à ces réglages."
   },
   {
-   "q": "Où est la mémoire de mon assistant ?",
-   "r": "Dans ton dossier Claude, sous-dossier everest-ton-dossier, copié sur GitHub. La synchro envoie et reçoit toutes les 10 minutes. Si tu perds ton ordinateur, rien n’est perdu."
-  },
-  {
-   "q": "Qui voit ce que je mets dans mon Everest ? Comment Louis voit mes réussites ?",
-   "r": "Toi. Louis regarde seulement si tes devoirs sont faits, pas leur contenu : dis tes réussites à ton Everest, il les note dans ton dossier et la synchro les envoie. Ton dépôt t’appartient : le jour où tu es autonome, tu déconnectes Louis de GitHub et tu restes seul propriétaire."
+   "q": "Où est la mémoire de mon assistant, et qui la voit ?",
+   "r": "Dans ton dossier Claude, sous-dossier everest-ton-dossier, copié sur GitHub toutes les 10 minutes : si tu perds ton ordinateur, rien n’est perdu. Toi seul la lis. Louis regarde seulement si tes devoirs sont faits, pas leur contenu : dis tes réussites à ton Everest, il les note. Ton dépôt t’appartient : le jour où tu es autonome, tu déconnectes Louis de GitHub."
   },
   {
    "q": "Quels connecteurs installer ?",
