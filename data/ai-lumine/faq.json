@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -38,16 +38,16 @@
    "r": "Pas sans l’avis de Louis. Souvent, l’outil fait déjà ce que ta routine du matin et tes compétences (skills) Everest font. N’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte : Instagram peut le bloquer. Envoie le lien à Louis, il regarde."
   },
   {
-   "q": "Mon assistant ne peut pas envoyer mes photos (Instagram, formulaire) ou télécharger un fichier",
-   "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que le dossier où elles sont (Téléchargements, ou ton dossier Claude) est bien relié au projet Everest, puis réessaie. Sinon, il prépare le texte et les photos, tu publies toi-même, et il note le blocage dans pilotage/demandes.md."
+   "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier ou renommer un fichier Drive",
+   "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que leur dossier est relié au projet Everest. Sur Drive, il ne peut renommer ou déplacer que les fichiers qu’il a créés lui-même : il te donne la liste des nouveaux noms et tu renommes toi-même."
   },
   {
    "q": "Comment faire ressortir mon site sur Google ?",
    "r": "Fais une page par service et cite les villes où tu interviens, dans les titres et les textes : chaque page peut sortir sur sa propre recherche. Mets ton téléphone en haut et en bas de chaque page. Partage le lien dans le groupe WhatsApp : les autres Illuminés te font leurs retours."
   },
   {
-   "q": "Mon site a été fait par une agence, je le corrige avec Claude ?",
-   "r": "Avant d’y passer du temps, demande à ton Everest de te faire ton propre site : il connaît ton entreprise, c’est gratuit (Cloudflare Pages) et ça se fait en une soirée. Tu en es propriétaire. Demande les instructions à Louis si elles ne sont pas encore dans ton dossier."
+   "q": "Mon site a été fait par une agence, ou je paie un contrat de maintenance pour mon site",
+   "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire."
   },
   {
    "q": "Ma fiche Google (pour les avis) est créée mais « non visible publiquement »",
@@ -62,8 +62,8 @@
    "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée."
   },
   {
-   "q": "Une fenêtre s’ouvre toute seule toutes les 10 minutes sur mon PC",
-   "r": "C’est la sauvegarde automatique de ton dossier : elle marche, tu peux l’ignorer. Louis prépare la mise à jour qui la rend invisible ; elle arrivera toute seule dans ton dossier. Pour savoir si elle est là, demande à ton assistant si le fichier systeme\\sync\\masquer-fenetre-windows.ps1 existe : si oui, ouvre l’onglet Code et colle « Lance ce fichier avec PowerShell, puis vérifie qu’une sauvegarde part dans les 10 minutes »."
+   "q": "Une fenêtre noire s’ouvre toute seule toutes les 10 minutes sur mon PC",
+   "r": "C’est la sauvegarde automatique de ton dossier. La correction qui la rend invisible est arrivée le 30/11 (système 1.6.2) : allume ton PC et laisse-le tourner, elle s’installe toute seule. Si la fenêtre revient, dis à ton assistant, depuis l’onglet Code : « lance le correctif de la fenêtre de synchro », puis préviens Louis."
   },
   {
    "q": "Ma tâche planifiée tourne, mais elle ne fait rien ou n’enregistre rien",
