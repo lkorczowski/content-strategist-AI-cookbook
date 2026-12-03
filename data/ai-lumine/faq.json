@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -38,16 +38,12 @@
    "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Le brouillon lui-même prend une à deux minutes."
   },
   {
-   "q": "Un ami m’a donné un outil GitHub pour gérer mon Instagram, je l’installe ?",
-   "r": "Pas sans l’avis de Louis. Souvent, l’outil fait déjà ce que ta routine du matin et tes compétences (skills) Everest font. N’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte : Instagram peut le bloquer. Envoie le lien à Louis, il regarde."
-  },
-  {
    "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier ou renommer un fichier Drive",
    "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que leur dossier est relié au projet Everest. Sur Drive, il ne peut renommer ou déplacer que les fichiers qu’il a créés lui-même : il te donne la liste des nouveaux noms et tu renommes toi-même."
   },
   {
-   "q": "L’installation d’un skill ou d’un outil bloque (erreur 403, site « hors liste autorisée »)",
-   "r": "Claude ne peut télécharger que depuis une liste de sites autorisés, par exemple pypi.org peut être refusé. Le plus simple : installe-le toi-même dans le Terminal de ton Mac (ou l’onglet Code de ton PC), ton assistant te donne les lignes à coller une par une et vérifie après chaque étape. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis."
+   "q": "L’installation d’un skill ou d’un outil bloque (erreur 403), ou on m’a conseillé un outil GitHub",
+   "r": "Claude ne peut télécharger que depuis une liste de sites autorisés, par exemple pypi.org peut être refusé. Le plus simple : installe-le toi-même dans le Terminal de ton Mac (ou l’onglet Code de ton PC), ton assistant te donne les lignes à coller une par une et vérifie après chaque étape. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis. Un outil trouvé ailleurs (par exemple pour Instagram) : envoie d’abord le lien à Louis, et n’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte."
   },
   {
    "q": "Comment faire ressortir mon site sur Google ?",
@@ -62,24 +58,28 @@
    "r": "Google doit d’abord la valider, ce qui peut prendre plusieurs jours (jusqu’à 5 jours d’après Google). S’il te demande une vidéo de vérification, filme-la et envoie-la : la validation suit en général en quelques jours. En attendant, complète la fiche (activité, zone, horaires, photos) et ne la recrée pas. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis."
   },
   {
+   "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
+   "r": "Un site mis en ligne par glisser-déposer sur Cloudflare ne change que quand tu le remets en ligne. La solution : relier Cloudflare Pages à ton dépôt GitHub, pour que chaque changement parte en ligne seul, puis une tâche planifiée par mois qui relève la note et met le bloc avis à jour. Ce branchement se fait avec Louis : demande-le-lui."
+  },
+  {
+   "q": "Je veux le compte rendu de mes appels, mais mon assistant ne sait pas lire mes enregistrements",
+   "r": "Pour l’instant, ton assistant ne transcrit pas les fichiers audio (.m4a) : Louis cherche un outil. En attendant, après chaque appel, dicte-lui en trois phrases qui a appelé, ce qu’il veut et la suite à donner. Le vendredi, il te sort le compte rendu de la semaine à envoyer à Louis."
+  },
+  {
    "q": "Mon ordinateur n’est pas toujours allumé, ou je veux parler à mon assistant depuis mon téléphone",
    "r": "L’assistant travaille sur l’ordinateur : s’il est éteint ou en veille, rien ne part. Laisse-le allumé et branché, et demande à ton assistant de régler la veille sur « Jamais » quand il est sur secteur. Ensuite tu lui parles depuis le projet Everest de l’appli sur ton téléphone ; s’il demande un dossier, choisis le dossier Claude qui contient ton dossier everest."
   },
   {
    "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, ou GitHub « non connecté »",
-   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée."
+   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée. Si la synchro a effacé des lignes, dis-lui : « compare avec GitHub et remets les lignes perdues », puis note le problème dans pilotage/demandes.md."
   },
   {
    "q": "Une fenêtre noire s’ouvre toute seule toutes les 10 minutes sur mon PC",
-   "r": "C’est la sauvegarde automatique de ton dossier. La correction qui la rend invisible est arrivée le 30/11 (système 1.6.2) : allume ton PC et laisse-le tourner, elle s’installe toute seule. Si la fenêtre revient, dis à ton assistant, depuis l’onglet Code : « lance le correctif de la fenêtre de synchro », puis préviens Louis."
+   "r": "C’est la sauvegarde automatique de ton dossier. La correction qui la rend invisible est arrivée le 30/11 (système 1.6.2) et s’installe toute seule, PC allumé. Si la fenêtre revient, ou si plus rien n’est sauvegardé depuis, dis à ton assistant, depuis l’onglet Code : « lance le correctif de la fenêtre de synchro, puis lance la tâche de synchro et vérifie qu’une sauvegarde arrive sur GitHub ; sinon note l’erreur exacte dans pilotage/demandes.md »."
   },
   {
    "q": "Ma tâche planifiée tourne, mais elle ne fait rien, n’enregistre rien ou dit « repository not enabled »",
    "r": "Demande à ton assistant de la recréer depuis une conversation où ton dossier est bien relié (le message « repository not enabled for this session » veut dire que la tâche a été créée sans ton dossier), en une seule version, puis de la lancer une fois devant toi. Vérifie qu’elle a écrit dans ton dossier. Si elle ne fait toujours rien, il note le message exact dans pilotage/demandes.md pour Louis."
-  },
-  {
-   "q": "Ma synchro a effacé des lignes que mon assistant avait écrites",
-   "r": "Dis à ton assistant : « compare avec GitHub et remets les lignes perdues ». Il note aussi le problème dans pilotage/demandes.md. Louis corrige la synchro pour qu’elle fusionne au lieu d’écraser."
   },
   {
    "q": "Le logo de ma signature disparaît des emails préparés par Claude",
