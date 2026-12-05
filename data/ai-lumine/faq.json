@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -34,8 +34,8 @@
    "r": "Chaque vendredi à 12 h 05, 20 à 25 minutes, en visio. Tu ne peux pas venir : préviens avant dans le groupe WhatsApp des Illuminés. Besoin de parler à Louis avant ? Prends un créneau avec Louis quand tu en as besoin : le lien est dans le groupe WhatsApp."
   },
   {
-   "q": "Mon logiciel de devis (Tolteck, Obat…) n’accepte pas l’IA",
-   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Le brouillon lui-même prend une à deux minutes."
+   "q": "Mon logiciel de devis ou de gestion (Tolteck, Obat, Axonaut…) n’accepte pas l’IA, ou refuse une saisie",
+   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Si le connecteur refuse une saisie (par exemple un avoir en montant négatif), ton assistant te crée une tâche avec les montants : tu la fais toi-même, et tu le notes dans pilotage/demandes.md pour que Louis cherche une solution."
   },
   {
    "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier ou renommer un fichier Drive",
