@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -20,6 +20,10 @@
   {
    "q": "Le micro de mon PC ne capte rien quand je dicte",
    "r": "Demande à ton assistant de vérifier le son avec toi. Souvent, il suffit d’ouvrir Paramètres, Son, ton micro, et de passer « Améliorations audio » sur « Désactivé », puis de refaire le test du micro. Vérifie aussi la touche « micro coupé » de ton clavier."
+  },
+  {
+   "q": "Des lignes disparaissent de mes tâches, ou mes devoirs se décochent tout seuls",
+   "r": "Ce n’est pas la synchro : deux conversations travaillent sur le même fichier, et la plus ancienne réécrit sa vieille copie. Garde une conversation par sujet et ferme les vieilles plutôt que de les reprendre des heures après. Ton assistant relit maintenant le fichier avant de le modifier ; si une ligne disparaît encore, note le fichier et l’heure dans pilotage/demandes.md."
   },
   {
    "q": "Mon assistant me dit que des tâches sont en retard",
@@ -75,7 +79,7 @@
   },
   {
    "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, ou GitHub « non connecté »",
-   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée. Si la synchro a effacé des lignes, dis-lui : « compare avec GitHub et remets les lignes perdues », puis note le problème dans pilotage/demandes.md."
+   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée."
   },
   {
    "q": "Une fenêtre noire s’ouvre toute seule toutes les 10 minutes sur mon PC",
@@ -88,10 +92,6 @@
   {
    "q": "Où est la mémoire de mon assistant, et qui la voit ?",
    "r": "Dans ton dossier Claude, sous-dossier everest-ton-dossier, copié sur GitHub toutes les 10 minutes : si tu perds ton ordinateur, rien n’est perdu. Toi seul la lis. Louis regarde seulement si tes devoirs sont faits, pas leur contenu : dis tes réussites à ton Everest, il les note. Ton dépôt t’appartient : le jour où tu es autonome, tu déconnectes Louis de GitHub."
-  },
-  {
-   "q": "Quels connecteurs installer ?",
-   "r": "Gmail, ou Microsoft 365 si tu es sur Outlook. Google Drive. Google Agenda. GitHub. Un par un, dans Personnaliser, Connecteurs. Une coche verte veut dire que c’est connecté."
   },
   {
    "q": "Est-ce que Claude envoie des emails sans moi ?",
