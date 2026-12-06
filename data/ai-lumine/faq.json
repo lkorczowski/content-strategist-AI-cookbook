@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-05",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -11,7 +11,7 @@
   },
   {
    "q": "J’atteins vite la limite de la semaine de Claude, ou il bloque sur les PDF et les Google Docs",
-   "r": "Ce qui use le plus ta limite : les PDF, Google Docs et Sheets relus en entier, et les tâches planifiées qui tournent souvent. Dis à ton assistant : « lis le document une seule fois et fais-en une fiche texte de travail », et espace les tâches planifiées qui n’ont rien à faire la plupart du temps. Avant de changer d’abonnement, écris à Louis ce que fait ton assistant chaque jour : il te dit si c’est normal, et le choix reste le tien."
+   "r": "C’est normal avec l’abonnement de base : inutile de prendre le plus cher, mieux vaut mettre cet argent en publicité. Ce qui use le plus : les PDF, Google Docs et Sheets relus en entier, et le travail sur ton site dans Cowork (passe plutôt par Claude Code). Dis à ton assistant : « fais une fiche texte de chaque document », « programme mes tâches planifiées la nuit, entre 3 h et 6 h », et « garde une marge de ma limite pour le quotidien »."
   },
   {
    "q": "Dictée ou appel vocal : lequel utiliser ?",
@@ -34,8 +34,8 @@
    "r": "Chaque vendredi à 12 h 05, 20 à 25 minutes, en visio. Tu ne peux pas venir : préviens avant dans le groupe WhatsApp des Illuminés. Besoin de parler à Louis avant ? Prends un créneau avec Louis quand tu en as besoin : le lien est dans le groupe WhatsApp."
   },
   {
-   "q": "Mon logiciel de devis (Tolteck, Obat…) n’accepte pas l’IA",
-   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Le brouillon lui-même prend une à deux minutes."
+   "q": "Mon logiciel de devis ou de gestion (Tolteck, Obat, Axonaut…) n’accepte pas l’IA, ou refuse une saisie",
+   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Si le connecteur refuse une saisie (par exemple un avoir en montant négatif), ton assistant te crée une tâche avec les montants : tu la fais toi-même, et tu le notes dans pilotage/demandes.md pour que Louis cherche une solution."
   },
   {
    "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier ou renommer un fichier Drive",
@@ -54,8 +54,12 @@
    "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire."
   },
   {
-   "q": "Ma fiche Google (pour les avis) est créée mais « non visible publiquement »",
-   "r": "Google doit d’abord la valider, ce qui peut prendre plusieurs jours (jusqu’à 5 jours d’après Google). S’il te demande une vidéo de vérification, filme-la et envoie-la : la validation suit en général en quelques jours. En attendant, complète la fiche (activité, zone, horaires, photos) et ne la recrée pas. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis."
+   "q": "Je peux relier ma banque à Claude, ou lui donner mes mots de passe ?",
+   "r": "Non pour la banque en direct : l’appli bancaire le déconnecte toutes les heures. Relie ta banque à un logiciel de comptabilité, et ton assistant travaille sur ce logiciel. Tes mots de passe vont dans un coffre-fort (Mots de passe d’Apple, Bitwarden…), jamais dans un document : tu pourras partager un accès sans donner le mot de passe."
+  },
+  {
+   "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ou ma vidéo de vérification est refusée",
+   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis."
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
@@ -63,7 +67,7 @@
   },
   {
    "q": "Je veux le compte rendu de mes appels, mais mon assistant ne sait pas lire mes enregistrements",
-   "r": "Pour l’instant, ton assistant ne transcrit pas les fichiers audio (.m4a) : Louis cherche un outil. En attendant, après chaque appel, dicte-lui en trois phrases qui a appelé, ce qu’il veut et la suite à donner. Le vendredi, il te sort le compte rendu de la semaine à envoyer à Louis."
+   "r": "Sur Android, tu peux enregistrer tes appels ; sur iPhone, Apple l’interdit. Un dictaphone pendant une visite de chantier marche déjà : donne le fichier à ton assistant et demande-lui le compte rendu. Si ton assistant répond qu’il ne peut pas lire tes fichiers audio, dis-le à Louis, qui cherche la solution avec toi ; en attendant, dicte-lui en trois phrases qui a appelé, ce qu’il veut et la suite à donner."
   },
   {
    "q": "Mon ordinateur n’est pas toujours allumé, ou je veux parler à mon assistant depuis mon téléphone",
@@ -80,10 +84,6 @@
   {
    "q": "Ma tâche planifiée tourne, mais elle ne fait rien, n’enregistre rien ou dit « repository not enabled »",
    "r": "Demande à ton assistant de la recréer depuis une conversation où ton dossier est bien relié (le message « repository not enabled for this session » veut dire que la tâche a été créée sans ton dossier), en une seule version, puis de la lancer une fois devant toi. Vérifie qu’elle a écrit dans ton dossier. Si elle ne fait toujours rien, il note le message exact dans pilotage/demandes.md pour Louis."
-  },
-  {
-   "q": "Le logo de ma signature disparaît des emails préparés par Claude",
-   "r": "Demande à ton assistant de joindre le logo comme image intégrée dans chaque brouillon, pas comme un lien, puis de te faire un brouillon test. Quand elle te plaît, colle-la toi-même dans Gmail (Paramètres, Signature) et dans ton logiciel de devis : Claude n’a pas accès à ces réglages."
   },
   {
    "q": "Où est la mémoire de mon assistant, et qui la voit ?",
