@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -42,12 +42,12 @@
    "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Si le connecteur refuse une saisie (par exemple un avoir en montant négatif), ton assistant te crée une tâche avec les montants : tu la fais toi-même, et tu le notes dans pilotage/demandes.md pour que Louis cherche une solution."
   },
   {
-   "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier ou renommer un fichier Drive",
-   "r": "Publier ou envoyer des photos se fait depuis une conversation sur ton ordinateur, Chrome ouvert : une tâche planifiée dans le cloud n’a ni Chrome ni tes fichiers. Si Chrome refuse les photos, vérifie que leur dossier est relié au projet Everest. Sur Drive, il ne peut renommer ou déplacer que les fichiers qu’il a créés lui-même : il te donne la liste des nouveaux noms et tu renommes toi-même."
+   "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier, renommer un fichier Drive, ou ma tâche du matin ne se connecte pas à mon logiciel",
+   "r": "Une tâche planifiée dans le cloud n’a ni Chrome, ni tes fichiers, ni tes sessions ouvertes : tout ce qui demande d’être connecté (photos à publier, logiciel de devis) se fait depuis une conversation sur ton ordinateur, Chrome ouvert et connecté. Si une session s’est fermée, reconnecte-toi toi-même, puis relance la tâche. Sur Drive, il ne peut renommer ou déplacer que les fichiers qu’il a créés : il te donne la liste des nouveaux noms et tu renommes toi-même."
   },
   {
-   "q": "L’installation d’un skill ou d’un outil bloque (erreur 403), ou on m’a conseillé un outil GitHub",
-   "r": "Claude ne peut télécharger que depuis une liste de sites autorisés, par exemple pypi.org peut être refusé. Le plus simple : installe-le toi-même dans le Terminal de ton Mac (ou l’onglet Code de ton PC), ton assistant te donne les lignes à coller une par une et vérifie après chaque étape. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis. Un outil trouvé ailleurs (par exemple pour Instagram) : envoie d’abord le lien à Louis, et n’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte."
+   "q": "L’installation d’un skill ou d’un outil bloque (erreur 403), un site est refusé, ou on m’a conseillé un outil GitHub",
+   "r": "Claude ne peut joindre qu’une liste de sites autorisés : pypi.org ou un site public (marchés publics, par exemple) peut être refusé depuis une tâche dans le cloud. Le plus simple : fais tourner ce travail sur ton ordinateur (Terminal du Mac, onglet Code du PC), ton assistant te donne les lignes à coller une par une. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis. Un outil trouvé ailleurs : envoie d’abord le lien à Louis, et n’installe jamais un outil qui demande ton mot de passe ou les cookies de ton compte."
   },
   {
    "q": "Comment faire ressortir mon site sur Google ?",
