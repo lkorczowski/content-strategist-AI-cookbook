@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07",
+ "maj": "2026-12-09",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -16,6 +16,10 @@
   {
    "q": "Dictée ou appel vocal : lequel utiliser ?",
    "r": "La dictée (le micro dans la zone où tu écris) garde toute la puissance de ton Everest, navigateur et logiciel de devis compris, mais il ne te répond pas à voix haute. L’appel vocal permet de discuter, par exemple dans le camion, mais il n’ouvre pas ton navigateur et voit seulement tes connecteurs. Après un appel vocal, écris toujours un mot dans la conversation pour que ton Everest enregistre ce qui a été dit."
+  },
+  {
+   "q": "Comment avoir le compte rendu d’une réunion de chantier ou de mes appels ?",
+   "r": "Sur iPhone, enregistre avec l’appli Dictaphone : elle écrit la transcription toute seule. Touche les trois petits points de l’enregistrement, copie la transcription et colle-la à ton assistant : il te rend un compte rendu en 2 minutes, tu relis et corriges. Un appel ne s’enregistre pas sur iPhone (Apple l’interdit, Android le permet) : dicte alors en trois phrases qui a appelé, ce qu’il veut et la suite ; si ton assistant dit qu’il ne sait pas lire un fichier audio, dis-le à Louis."
   },
   {
    "q": "Le micro de mon PC ne capte rien quand je dicte",
@@ -68,10 +72,6 @@
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
    "r": "Un site mis en ligne par glisser-déposer sur Cloudflare ne change que quand tu le remets en ligne. La solution : relier Cloudflare Pages à ton dépôt GitHub, pour que chaque changement parte en ligne seul, puis une tâche planifiée par mois qui relève la note et met le bloc avis à jour. Ce branchement se fait avec Louis : demande-le-lui."
-  },
-  {
-   "q": "Je veux le compte rendu de mes appels, mais mon assistant ne sait pas lire mes enregistrements",
-   "r": "Sur Android, tu peux enregistrer tes appels ; sur iPhone, Apple l’interdit. Un dictaphone pendant une visite de chantier marche déjà : donne le fichier à ton assistant et demande-lui le compte rendu. Si ton assistant répond qu’il ne peut pas lire tes fichiers audio, dis-le à Louis, qui cherche la solution avec toi ; en attendant, dicte-lui en trois phrases qui a appelé, ce qu’il veut et la suite à donner."
   },
   {
    "q": "Mon ordinateur n’est pas toujours allumé, ou je veux parler à mon assistant depuis mon téléphone",
