@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -22,6 +22,10 @@
    "r": "Sur iPhone, enregistre avec l’appli Dictaphone : elle écrit la transcription toute seule. Touche les trois petits points de l’enregistrement, copie la transcription et colle-la à ton assistant : il te rend un compte rendu en 2 minutes, tu relis et corriges. Un appel ne s’enregistre pas sur iPhone (Apple l’interdit, Android le permet) : dicte alors en trois phrases qui a appelé, ce qu’il veut et la suite ; si ton assistant dit qu’il ne sait pas lire un fichier audio, dis-le à Louis."
   },
   {
+   "q": "Je lance une pub Facebook et Instagram : comment recevoir les contacts, et Meta refuse ma vidéo dans le fil Instagram",
+   "r": "Fais un seul formulaire pour toutes tes pubs, et relie-le à Make : chaque contact arrive tout seul dans ton Google Sheet et dans ton logiciel de gestion (ton assistant crée la chaîne, tu ajoutes toi-même les connexions). En attendant, télécharge les contacts chaque soir depuis le centre de prospects et rappelle-les vite. Si Meta refuse une vidéo verticale (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils : Stories et Reels gardent le 9:16."
+  },
+  {
    "q": "Le micro de mon PC ne capte rien quand je dicte",
    "r": "Demande à ton assistant de vérifier le son avec toi. Souvent, il suffit d’ouvrir Paramètres, Son, ton micro, et de passer « Améliorations audio » sur « Désactivé », puis de refaire le test du micro. Vérifie aussi la touche « micro coupé » de ton clavier."
   },
@@ -38,12 +42,8 @@
    "r": "Bravo. Dis-le dans le groupe WhatsApp ou à Louis : il t’envoie les devoirs suivants. En attendant, demande à ton assistant ce qu’il pourrait faire à ta place chaque semaine."
   },
   {
-   "q": "Quand a lieu l’appel de groupe ?",
-   "r": "Chaque vendredi à 12 h 05, 20 à 25 minutes, en visio. Tu ne peux pas venir : préviens avant dans le groupe WhatsApp des Illuminés. Besoin de parler à Louis avant ? Prends un créneau avec Louis quand tu en as besoin : le lien est dans le groupe WhatsApp."
-  },
-  {
    "q": "Mon logiciel de devis ou de gestion (Tolteck, Obat, Axonaut…) n’accepte pas l’IA, ou refuse une saisie",
-   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Si le connecteur refuse une saisie (par exemple un avoir en montant négatif), ton assistant te crée une tâche avec les montants : tu la fais toi-même, et tu le notes dans pilotage/demandes.md pour que Louis cherche une solution."
+   "r": "Ton assistant prend la main sur Chrome et saisit comme toi : il clique, vérifie par capture d’écran, passe à la ligne suivante. C’est plus lent, mais tu n’as pas besoin d’être devant. Si le connecteur refuse une saisie (par exemple un avoir en montant négatif), ton assistant te crée une tâche avec les montants : tu la fais toi-même, et tu le notes dans pilotage/demandes.md pour que Louis cherche une solution. Si le connecteur ne répond plus du tout (« délai dépassé »), ce n’est pas toi : ton assistant le note dans pilotage/demandes.md et réessaie plus tard."
   },
   {
    "q": "Mon assistant ne peut pas envoyer mes photos, télécharger un fichier, renommer un fichier Drive, ou ma tâche du matin ne se connecte pas à mon logiciel",
@@ -98,8 +98,8 @@
    "r": "Par défaut, non : il prépare des brouillons, tu relis et tu envoies. Tu peux aussi lui dire « envoie-le sans validation de ma part ». Astuce : demande-lui de te prévenir quand des brouillons attendent, par exemple avec un rendez-vous dans ton agenda qui les liste."
   },
   {
-   "q": "Je suis bloqué",
-   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde. Ton assistant peut aussi noter le problème dans pilotage/demandes.md, Louis le lit et répond à distance. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp)."
+   "q": "Je suis bloqué, ou quand a lieu l’appel de groupe ?",
+   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe."
   }
  ]
 }
