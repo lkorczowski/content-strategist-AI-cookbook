@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
    "r": "Trois réglages. 1) Menu en bas à gauche, Personnaliser, Connecteurs, clique sur chaque connecteur (Gmail, Outlook…) : dans « Autorisations des outils », mets chaque groupe sur « Toujours autoriser ». 2) Dans les paramètres du projet Everest et en bas de la zone de saisie, choisis le mode Auto. 3) Sur un site, choisis « Toujours autoriser les actions sur ce site ». Si le réglage ne tient pas d’une conversation à l’autre, demande à ton assistant d’écrire une issue GitHub avec le contexte."
   },
   {
-   "q": "Je veux faire une pub Facebook et Instagram comme Gaëtan : par où commencer, et Meta refuse ma vidéo dans le fil Instagram",
-   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils."
+   "q": "Je veux faire une pub Facebook et Instagram comme Gaëtan, ou mon premier Reel : par où commencer, et Meta refuse ma vidéo dans le fil Instagram",
+   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils. Pour un Reel : fais court et montre surtout l’avant et l’après ; évite de longues images de pose et de câbles, qui inquiètent le client."
   },
   {
    "q": "Mon assistant s’arrête dès qu’il bloque",
@@ -46,8 +46,8 @@
    "r": "Avant de choisir, compare avec Axonaut, que Gaëtan utilise avec Claude : pour son parrainage, réponds à son message dans le groupe WhatsApp avec ton adresse email, et vérifie les prix sur leur site. Si ton logiciel n’accepte pas l’IA, ton assistant prend la main sur Chrome et saisit comme toi, plus lentement, sans que tu sois devant. Si une saisie est refusée (par exemple un avoir en négatif) ou si le connecteur ne répond plus, ton assistant te crée une tâche avec les montants et le note dans pilotage/demandes.md pour Louis."
   },
   {
-   "q": "Mon assistant ne peut pas envoyer mes photos, programmer mes posts, renommer un fichier Drive, ou ma tâche planifiée ne se connecte pas à mon logiciel",
-   "r": "Une tâche planifiée qui tourne dans le cloud n’a ni Chrome, ni tes fichiers, ni tes sessions ouvertes. Dans l’appli Claude de ton ordinateur, ouvre la tâche et active « Exiger cet ordinateur » : elle tournera chez toi, Chrome compris, ordinateur allumé. Si une session s’est fermée, reconnecte-toi toi-même puis relance la tâche. Sur Drive, il ne peut renommer que les fichiers qu’il a créés : il te donne la liste des nouveaux noms et tu renommes toi-même."
+   "q": "Mon assistant ne peut pas envoyer mes photos, programmer mes posts, renommer un fichier Drive, récupérer une grosse vidéo, ou ma tâche planifiée ne se connecte pas à mon logiciel",
+   "r": "Une tâche planifiée qui tourne dans le cloud n’a ni Chrome, ni tes fichiers, ni tes sessions ouvertes. Dans l’appli Claude de ton ordinateur, ouvre la tâche et active « Exiger cet ordinateur » : elle tournera chez toi, Chrome compris, ordinateur allumé. Même chose pour une vidéo de chantier de plus de 10 Mo : une conversation dans le cloud ne peut pas la récupérer depuis Drive, fais ce travail sur ton ordinateur (onglet Code de l’appli Claude). Si une session s’est fermée, reconnecte-toi toi-même puis relance la tâche. Sur Drive, il ne peut renommer que les fichiers qu’il a créés : il te donne la liste des nouveaux noms et tu renommes toi-même."
   },
   {
    "q": "L’installation d’un skill ou d’un outil bloque (erreur 403), un site est refusé, ou on m’a conseillé un outil GitHub",
