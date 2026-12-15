@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -14,8 +14,8 @@
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
   },
   {
-   "q": "J’atteins vite la limite de la semaine de Claude, ou il bloque sur les PDF et les Google Docs",
-   "r": "C’est normal avec l’abonnement de base : inutile de prendre le plus cher, mieux vaut mettre cet argent en publicité. Ce qui use le plus : les PDF, Google Docs et Sheets relus en entier, et le travail sur ton site dans Cowork (passe plutôt par Claude Code). Dis à ton assistant : « fais une fiche texte de chaque document », « programme mes tâches planifiées la nuit, entre 3 h et 6 h », et « garde une marge de ma limite pour le quotidien »."
+   "q": "J’atteins vite la limite de la semaine de Claude (déjà 70 % le mardi), ou il bloque sur les PDF et les Google Docs",
+   "r": "C’est normal avec l’abonnement de base : inutile de prendre le plus cher, mieux vaut mettre cet argent en publicité. Ce qui use le plus : les PDF, Google Docs et Sheets relus en entier, le travail sur ton site dans Cowork (passe plutôt par Claude Code) et plusieurs versions d’une même vidéo. Dis à ton assistant : « fais une fiche texte de chaque document », « programme mes tâches planifiées la nuit, entre 3 h et 6 h », « garde une marge de ma limite pour le quotidien », et s’il est déjà haut en début de semaine : « dis-moi quelles conversations et tâches ont le plus consommé »."
   },
   {
    "q": "Dictée ou appel vocal : lequel utiliser ?",
@@ -86,8 +86,8 @@
    "r": "C’est la sauvegarde automatique de ton dossier. La correction qui la rend invisible est arrivée le 30/11 (système 1.6.2) et s’installe toute seule, PC allumé. Si la fenêtre revient, ou si plus rien n’est sauvegardé depuis, dis à ton assistant, depuis l’onglet Code : « lance le correctif de la fenêtre de synchro, puis lance la tâche de synchro et vérifie qu’une sauvegarde arrive sur GitHub ; sinon note l’erreur exacte dans pilotage/demandes.md »."
   },
   {
-   "q": "Ma tâche planifiée tourne, mais elle ne fait rien, n’enregistre rien ou dit « repository not enabled »",
-   "r": "Demande à ton assistant de la recréer depuis une conversation où ton dossier est bien relié (le message « repository not enabled for this session » veut dire que la tâche a été créée sans ton dossier), en une seule version, puis de la lancer une fois devant toi. Vérifie qu’elle a écrit dans ton dossier. Si elle ne fait toujours rien, il note le message exact dans pilotage/demandes.md pour Louis."
+   "q": "Ma tâche planifiée ne fait rien, dit « repository not enabled », ou mon assistant ne trouve pas mon dossier",
+   "r": "Ton dossier est dans Documents, sous-dossier Claude : dis à ton assistant de regarder là et ajoute ce dossier à la conversation ; il travaille dans ce dossier, sans accès GitHub en plus. Pour une tâche planifiée, demande-lui de la recréer depuis une conversation où ce dossier est relié (« repository not enabled for this session » veut dire qu’elle a été créée sans), puis de la lancer une fois devant toi. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis."
   },
   {
    "q": "Où est la mémoire de mon assistant, et qui la voit ?",
