@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -66,8 +66,8 @@
    "r": "Non pour la banque en direct : l’appli bancaire le déconnecte toutes les heures. Relie ta banque à un logiciel de comptabilité, et ton assistant travaille sur ce logiciel. Tes mots de passe vont dans un coffre-fort (Mots de passe d’Apple, Bitwarden…), jamais dans un document : tu pourras partager un accès sans donner le mot de passe."
   },
   {
-   "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ou ma vidéo de vérification est refusée",
-   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis."
+   "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ma vidéo de vérification est refusée, ou je n’arrive pas à joindre Google",
+   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Si la vidéo est refusée plusieurs fois et que Google raccroche au téléphone, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
