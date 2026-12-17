@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -46,8 +46,8 @@
    "r": "Avant de choisir, compare avec Axonaut, que Gaëtan utilise avec Claude : pour son parrainage, réponds à son message dans le groupe WhatsApp avec ton adresse email, et vérifie les prix sur leur site. Si ton logiciel n’accepte pas l’IA, ton assistant prend la main sur Chrome et saisit comme toi, plus lentement, sans que tu sois devant. Si une saisie est refusée (par exemple un avoir en négatif) ou si le connecteur ne répond plus, ton assistant te crée une tâche avec les montants et le note dans pilotage/demandes.md pour Louis."
   },
   {
-   "q": "Mon assistant ne peut pas envoyer mes photos, programmer mes posts, renommer un fichier Drive, récupérer une grosse vidéo, ou ma tâche planifiée ne se connecte pas à mon logiciel",
-   "r": "Une tâche planifiée qui tourne dans le cloud n’a ni Chrome, ni tes fichiers, ni tes sessions ouvertes. Dans l’appli Claude de ton ordinateur, ouvre la tâche et active « Exiger cet ordinateur » : elle tournera chez toi, Chrome compris, ordinateur allumé. Même chose pour une vidéo de chantier de plus de 10 Mo : une conversation dans le cloud ne peut pas la récupérer depuis Drive, fais ce travail sur ton ordinateur (onglet Code de l’appli Claude). Si une session s’est fermée, reconnecte-toi toi-même puis relance la tâche. Sur Drive, il ne peut renommer que les fichiers qu’il a créés : il te donne la liste des nouveaux noms et tu renommes toi-même."
+   "q": "Mon assistant ne peut pas envoyer mes photos, programmer mes posts, renommer un fichier Drive, récupérer une grosse vidéo, ma tâche planifiée ne se connecte pas à mon logiciel, ou l’extension Claude dans Chrome ne répond pas",
+   "r": "Une tâche planifiée qui tourne dans le cloud n’a ni Chrome, ni tes fichiers, ni tes sessions ouvertes. Dans l’appli Claude de ton ordinateur, ouvre la tâche et active « Exiger cet ordinateur » : elle tournera chez toi, Chrome compris, ordinateur allumé. Même chose pour une vidéo de chantier de plus de 10 Mo : une conversation dans le cloud ne peut pas la récupérer depuis Drive, fais ce travail sur ton ordinateur (onglet Code de l’appli Claude). Si une session s’est fermée, reconnecte-toi toi-même puis relance la tâche. Sur Drive, il ne peut renommer que les fichiers qu’il a créés : il te donne la liste des nouveaux noms et tu renommes toi-même. Si ton assistant dit que l’extension Claude dans Chrome ne répond pas : laisse Chrome ouvert, sur le profil où l’extension Claude est installée. Si Chrome t’affiche le choix du profil à chaque ouverture, décoche « Afficher au démarrage » dans cette fenêtre."
   },
   {
    "q": "L’installation d’un skill ou d’un outil bloque (erreur 403), un site est refusé, ou on m’a conseillé un outil GitHub",
