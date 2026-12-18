@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -7,35 +7,35 @@
   },
   {
    "q": "Je veux faire une pub Facebook et Instagram comme Gaëtan, ou mon premier Reel : par où commencer, et Meta refuse ma vidéo dans le fil Instagram",
-   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils. Pour un Reel : fais court et montre surtout l’avant et l’après ; évite de longues images de pose et de câbles, qui inquiètent le client."
+   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils. Pour un Reel : fais court et montre surtout l’avant et l’après ; évite de longues images de pose et de câbles, qui inquiètent le client. Avant de lancer : la pub demande du temps concentré pour la monter, puis pour la suivre. Rappelle chaque contact dans les 5 minutes, tant qu’il a encore son projet en tête : sans rappel, la pub ne rapporte rien. Évite de lancer juste avant Noël : janvier à mars est un meilleur moment pour les projets de maison."
   },
   {
    "q": "Mon assistant s’arrête dès qu’il bloque",
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
   },
   {
-   "q": "J’atteins vite la limite de la semaine de Claude (déjà 70 % le mardi), ou il bloque sur les PDF et les Google Docs",
-   "r": "C’est normal avec l’abonnement de base : inutile de prendre le plus cher, mieux vaut mettre cet argent en publicité. Ce qui use le plus : les PDF, Google Docs et Sheets relus en entier, le travail sur ton site dans Cowork (passe plutôt par Claude Code) et plusieurs versions d’une même vidéo. Dis à ton assistant : « fais une fiche texte de chaque document », « programme mes tâches planifiées la nuit, entre 3 h et 6 h », « garde une marge de ma limite pour le quotidien », et s’il est déjà haut en début de semaine : « dis-moi quelles conversations et tâches ont le plus consommé »."
+   "q": "La nouvelle version des projets Claude, avec un chef de projet et des sous-agents : dois-je passer ?",
+   "r": "Seulement si ton Everest marche déjà bien au quotidien, sans blocage. Tu ne parles plus qu’à une conversation, ton chef de projet : il fixe les échéances, te dit ce qui demande ton attention et confie chaque tâche à un sous-agent. Tu peux toujours ouvrir la conversation d’une tâche (tes factures, par exemple) pour voir où elle en est, avec la barre de recherche, mais elles ne sont plus rangées par date. Claude Code y est intégré : ton site, par exemple, se modifie directement. Si tu te sens prêt, demande à Louis le tuto."
   },
   {
-   "q": "Dictée ou appel vocal : lequel utiliser ?",
-   "r": "La dictée (le micro dans la zone où tu écris) garde toute la puissance de ton Everest, navigateur et logiciel de devis compris, mais il ne te répond pas à voix haute. L’appel vocal permet de discuter, par exemple dans le camion, mais il n’ouvre pas ton navigateur et voit seulement tes connecteurs. Après un appel vocal, écris toujours un mot dans la conversation pour que ton Everest enregistre ce qui a été dit."
+   "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
+   "r": "Donne-lui la règle une fois, puis demande-lui de l’écrire dans ton kb pour qu’il ne l’oublie plus : par exemple « aux clients, tu signes comme mon assistant ; à ma comptable, à l’avocat et pour le personnel, c’est moi qui signe ». S’il recommence, vérifie que ton dossier est bien connecté au projet Everest : une conversation ouverte hors du projet ne lit pas tes règles."
+  },
+  {
+   "q": "J’atteins vite la limite de la semaine de Claude (déjà 70 % le mardi), ou il bloque sur les PDF et les Google Docs",
+   "r": "Une conversation longue relit tout son passé à chaque message : un seul message peut alors user la moitié de ta limite des 5 heures. Ouvre une nouvelle conversation par dossier (une facture, un devis, un chantier) et ne relance pas le soir une conversation de la journée pour un oubli : ouvre-en une nouvelle. Les autres gros consommateurs : les PDF, Google Docs et Sheets relus en entier, plusieurs versions d’une même vidéo, et le travail sur ton site depuis le chat, qui tourne sur une machine dans le cloud : passe plutôt par l’onglet Code de l’appli sur ton PC. Dis à ton assistant : « fais une fiche texte de chaque document », « programme mes tâches planifiées la nuit, entre 3 h et 6 h », « garde une marge pour le quotidien », et s’il est déjà haut en début de semaine : « fais-moi l’audit de ce qui a le plus consommé ». Inutile de prendre l’abonnement le plus cher : mets plutôt cet argent en publicité."
+  },
+  {
+   "q": "Dictée ou appel vocal : lequel utiliser, et mon micro ne capte rien",
+   "r": "La dictée (le micro dans la zone où tu écris) garde toute la puissance de ton Everest, navigateur et logiciel de devis compris, mais il ne te répond pas à voix haute. L’appel vocal permet de discuter, par exemple dans le camion, mais il n’ouvre pas ton navigateur et voit seulement tes connecteurs. Après un appel vocal, écris toujours un mot dans la conversation pour que ton Everest enregistre ce qui a été dit. Si le micro du PC ne capte rien : Paramètres, Son, ton micro, « Améliorations audio » sur « Désactivé », puis refais le test ; vérifie aussi la touche « micro coupé » du clavier."
   },
   {
    "q": "Comment avoir le compte rendu d’une réunion de chantier ou de mes appels ?",
    "r": "Sur iPhone, enregistre avec l’appli Dictaphone : elle écrit la transcription toute seule. Touche les trois petits points de l’enregistrement, copie la transcription et colle-la à ton assistant : il te rend un compte rendu en 2 minutes, tu relis et corriges. Un appel ne s’enregistre pas sur iPhone (Apple l’interdit, Android le permet) : dicte alors en trois phrases qui a appelé, ce qu’il veut et la suite ; si ton assistant dit qu’il ne sait pas lire un fichier audio, dis-le à Louis."
   },
   {
-   "q": "Le micro de mon PC ne capte rien quand je dicte",
-   "r": "Demande à ton assistant de vérifier le son avec toi. Souvent, il suffit d’ouvrir Paramètres, Son, ton micro, et de passer « Améliorations audio » sur « Désactivé », puis de refaire le test du micro. Vérifie aussi la touche « micro coupé » de ton clavier."
-  },
-  {
-   "q": "Des lignes disparaissent de mes tâches, ou mes devoirs se décochent tout seuls",
-   "r": "Ce n’est pas la synchro : deux conversations travaillent sur le même fichier, et la plus ancienne réécrit sa vieille copie. Garde une conversation par sujet et ferme les vieilles plutôt que de les reprendre des heures après. Ton assistant relit maintenant le fichier avant de le modifier ; si une ligne disparaît encore, note le fichier et l’heure dans pilotage/demandes.md."
-  },
-  {
-   "q": "Mon assistant me dit que des tâches sont en retard",
-   "r": "Ouvre tes tâches avec lui. Coche ce qui est fait, donne une nouvelle date au reste, ou passe-le en priorité B. C’est à toi de trancher, pas à Louis."
+   "q": "Des lignes disparaissent de mes tâches, ou mes devoirs se décochent tout seuls, ou mon assistant me dit que des tâches sont en retard",
+   "r": "Ce n’est pas la synchro : deux conversations travaillent sur le même fichier, et la plus ancienne réécrit sa vieille copie. Garde une conversation par sujet et ferme les vieilles plutôt que de les reprendre des heures après. Ton assistant relit maintenant le fichier avant de le modifier ; si une ligne disparaît encore, note le fichier et l’heure dans pilotage/demandes.md. Tâches en retard : ouvre-les avec lui, coche ce qui est fait, donne une nouvelle date au reste ou passe-le en priorité B. C’est à toi de trancher."
   },
   {
    "q": "J’ai fini mes devoirs, et maintenant ?",
@@ -58,8 +58,8 @@
    "r": "Fais une page par service et cite les villes où tu interviens, dans les titres et les textes : chaque page peut sortir sur sa propre recherche. Mets ton téléphone en haut et en bas de chaque page. Partage le lien dans le groupe WhatsApp : les autres Illuminés te font leurs retours."
   },
   {
-   "q": "Mon site a été fait par une agence, ou je paie un contrat de maintenance pour mon site",
-   "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire."
+   "q": "Mon site a été fait par une agence, je paie un contrat de maintenance, ou je cherche où héberger mon site",
+   "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire. Pour l’héberger, pas besoin de payer : Cloudflare Pages est gratuit. Changer d’hébergement ne change pas ton référencement ; seul le contenu de tes pages compte. Demande à ton assistant le tuto pas à pas et bloque 15 à 20 minutes : quelques lignes à copier chez ton fournisseur de domaine et dans Cloudflare, puis retirer les anciennes chez ton ancien hébergeur."
   },
   {
    "q": "Je peux relier ma banque à Claude, ou lui donner mes mots de passe ?",
@@ -67,7 +67,7 @@
   },
   {
    "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ma vidéo de vérification est refusée, ou je n’arrive pas à joindre Google",
-   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Si la vidéo est refusée plusieurs fois et que Google raccroche au téléphone, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
+   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Si tu travailles depuis chez toi sans enseigne, colle une affiche avec ton logo et le nom de ta société sur ton camion (de la pâte à fixe suffit), ouvre le camion sur tes outils, et termine en filmant ton extrait Kbis à l’écran, avec l’adresse et le numéro de la société. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Si la vidéo est refusée plusieurs fois et que Google raccroche au téléphone, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
