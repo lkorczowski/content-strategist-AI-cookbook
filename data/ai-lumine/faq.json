@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -14,8 +14,8 @@
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
   },
   {
-   "q": "La nouvelle version des projets Claude, avec un chef de projet et des sous-agents : dois-je passer ?",
-   "r": "Seulement si ton Everest marche déjà bien au quotidien, sans blocage. Tu ne parles plus qu’à une conversation, ton chef de projet : il fixe les échéances, te dit ce qui demande ton attention et confie chaque tâche à un sous-agent. Tu peux toujours ouvrir la conversation d’une tâche (tes factures, par exemple) pour voir où elle en est, avec la barre de recherche, mais elles ne sont plus rangées par date. Claude Code y est intégré : ton site, par exemple, se modifie directement. Si tu te sens prêt, demande à Louis le tuto."
+   "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, et comment savoir si je suis prêt ?",
+   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles."
   },
   {
    "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
