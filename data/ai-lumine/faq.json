@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -74,8 +74,8 @@
    "r": "Un site mis en ligne par glisser-déposer sur Cloudflare ne change que quand tu le remets en ligne. La solution : relier Cloudflare Pages à ton dépôt GitHub, pour que chaque changement parte en ligne seul, puis une tâche planifiée par mois qui relève la note et met le bloc avis à jour. Ce branchement se fait avec Louis : demande-le-lui."
   },
   {
-   "q": "Mon ordinateur n’est pas toujours allumé, ou je veux parler à mon assistant depuis mon téléphone",
-   "r": "L’assistant travaille sur l’ordinateur : s’il est éteint ou en veille, rien ne part. Laisse-le allumé et branché, et demande à ton assistant de régler la veille sur « Jamais » quand il est sur secteur. Ensuite tu lui parles depuis le projet Everest de l’appli sur ton téléphone ; s’il demande un dossier, choisis le dossier Claude qui contient ton dossier everest."
+   "q": "Mon ordinateur n’est pas toujours allumé, je veux parler à mon assistant depuis mon téléphone, ou la connexion à un site échoue quand je ne suis pas devant l’ordinateur",
+   "r": "L’assistant travaille sur l’ordinateur : s’il est éteint ou en veille, rien ne part. Laisse-le allumé et branché, et demande à ton assistant de régler la veille sur « Jamais » quand il est sur secteur. Ensuite tu lui parles depuis le projet Everest de l’appli sur ton téléphone ; s’il demande un dossier, choisis le dossier Claude qui contient ton dossier everest. Une connexion à un site (identifiant et mot de passe) se fait devant l’ordinateur : connecte-toi une fois toi-même dans Chrome, la session reste ouverte, puis relance la demande depuis ton téléphone."
   },
   {
    "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, ou GitHub « non connecté »",
