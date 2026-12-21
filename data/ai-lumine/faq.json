@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -7,7 +7,7 @@
   },
   {
    "q": "Je veux faire une pub Facebook et Instagram comme Gaëtan, ou mon premier Reel : par où commencer, et Meta refuse ma vidéo dans le fil Instagram",
-   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils. Pour un Reel : fais court et montre surtout l’avant et l’après ; évite de longues images de pose et de câbles, qui inquiètent le client. Pour la phrase d’accroche écrite à l’écran, dis à ton assistant « utilise le skill statur-hook-stacking du cookbook public de Louis » ; s’il ne le trouve pas, il le note dans pilotage/demandes.md. Avant de lancer : la pub demande du temps concentré pour la monter, puis pour la suivre. Rappelle chaque contact dans les 5 minutes, tant qu’il a encore son projet en tête : sans rappel, la pub ne rapporte rien. Évite de lancer juste avant Noël : janvier à mars est un meilleur moment pour les projets de maison."
+   "r": "Ton Everest a reçu le skill everest-pub-meta-prospects : dis-lui « prépare ma pub Meta avec le skill everest-pub-meta-prospects ». Il prépare le formulaire en 3 questions, la campagne en brouillon, le tableau Google des contacts, la chaîne Make et les emails de suivi ; toi, tu ajoutes les connexions, tu fixes le budget et tu lances la pub. Une vidéo d’une minute face caméra sur un chantier suffit, et si Meta refuse le format vertical (9:16) dans le fil Instagram, ajoute une version 4:5 pour les fils. Pour un Reel : fais court et montre surtout l’avant et l’après ; évite de longues images de pose et de câbles, qui inquiètent le client. Pour la phrase d’accroche écrite à l’écran, dis à ton assistant « utilise le skill statur-hook-stacking du cookbook public de Louis » ; s’il ne le trouve pas, il le note dans pilotage/demandes.md. Avant de lancer : la pub demande du temps concentré pour la monter, puis pour la suivre. Rappelle chaque contact dans les 5 minutes, tant qu’il a encore son projet en tête : sans rappel, la pub ne rapporte rien. Mets une alerte dans ton agenda à chaque nouveau contact et note l’heure du 1er appel : chaque lundi, tu vois si tu as rappelé assez vite. Évite de lancer juste avant Noël : janvier à mars est un meilleur moment pour les projets de maison."
   },
   {
    "q": "Mon assistant s’arrête dès qu’il bloque",
@@ -87,7 +87,7 @@
   },
   {
    "q": "Ma tâche planifiée ne fait rien, dit « repository not enabled », ou mon assistant ne trouve pas mon dossier",
-   "r": "Ton dossier est dans Documents, sous-dossier Claude : dis à ton assistant de regarder là et ajoute ce dossier à la conversation ; il travaille dans ce dossier, sans accès GitHub en plus. Pour une tâche planifiée, demande-lui de la recréer depuis une conversation où ce dossier est relié (« repository not enabled for this session » veut dire qu’elle a été créée sans), puis de la lancer une fois devant toi. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis."
+   "r": "Ton dossier est dans Documents, sous-dossier Claude : dis à ton assistant de regarder là et ajoute ce dossier à la conversation ; il travaille dans ce dossier, sans accès GitHub en plus. Pour une tâche planifiée, demande-lui de la recréer depuis une conversation où ce dossier est relié (« repository not enabled for this session » veut dire qu’elle a été créée sans), puis de la lancer une fois devant toi. Si ça bloque encore, il note le message exact dans pilotage/demandes.md pour Louis. Une tâche planifiée n’a pas toujours accès aux issues de GitHub : elle note alors sa question dans pilotage/demandes.md, la synchro l’envoie et Louis répond là."
   },
   {
    "q": "Où est la mémoire de mon assistant, et qui la voit ?",
@@ -99,7 +99,7 @@
   },
   {
    "q": "Je suis bloqué, ou quand a lieu l’appel de groupe ?",
-   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe."
+   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe. Les semaines de fêtes (vendredi 25/12 et 01/01), Louis dit dans le groupe si l’appel est maintenu ou décalé."
   }
  ]
 }
