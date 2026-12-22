@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -14,8 +14,8 @@
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
   },
   {
-   "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, et comment savoir si je suis prêt ?",
-   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles."
+   "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, comment savoir si je suis prêt, et quand la lancer ?",
+   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui, ton assistant l’installe avec toi, après le tuto ; tu n’as rien d’autre à préparer que la fiche."
   },
   {
    "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
@@ -34,8 +34,8 @@
    "r": "Sur iPhone, enregistre avec l’appli Dictaphone : elle écrit la transcription toute seule. Touche les trois petits points de l’enregistrement, copie la transcription et colle-la à ton assistant : il te rend un compte rendu en 2 minutes, tu relis et corriges. Un appel ne s’enregistre pas sur iPhone (Apple l’interdit, Android le permet) : dicte alors en trois phrases qui a appelé, ce qu’il veut et la suite ; si ton assistant dit qu’il ne sait pas lire un fichier audio, dis-le à Louis."
   },
   {
-   "q": "Des lignes disparaissent de mes tâches, ou mes devoirs se décochent tout seuls, ou mon assistant me dit que des tâches sont en retard",
-   "r": "Ce n’est pas la synchro : deux conversations travaillent sur le même fichier, et la plus ancienne réécrit sa vieille copie. Garde une conversation par sujet et ferme les vieilles plutôt que de les reprendre des heures après. Ton assistant relit maintenant le fichier avant de le modifier ; si une ligne disparaît encore, note le fichier et l’heure dans pilotage/demandes.md. Tâches en retard : ouvre-les avec lui, coche ce qui est fait, donne une nouvelle date au reste ou passe-le en priorité B. C’est à toi de trancher."
+   "q": "Des lignes disparaissent de mes tâches, mes devoirs se décochent tout seuls, ou mon assistant me dit qu’une chose est à faire alors qu’elle est déjà faite",
+   "r": "Ce n’est pas la synchro : deux conversations travaillent sur le même fichier, et la plus ancienne réécrit sa vieille copie. Garde une conversation par sujet et ferme les vieilles plutôt que de les reprendre des heures après. Ton assistant relit maintenant le fichier avant de le modifier ; si une ligne disparaît encore, note le fichier et l’heure dans pilotage/demandes.md. Tâches en retard : ouvre-les avec lui, coche ce qui est fait, donne une nouvelle date au reste ou passe-le en priorité B. C’est à toi de trancher. S’il annonce une chose à faire (surtout en vocal), demande-lui de vérifier d’abord dans tes emails ou ton logiciel avant d’agir ; s’il s’est trompé, note le cas dans pilotage/demandes.md."
   },
   {
    "q": "J’ai fini mes devoirs, et maintenant ?",
@@ -67,7 +67,7 @@
   },
   {
    "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ma vidéo de vérification est refusée, ou je n’arrive pas à joindre Google",
-   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Si tu travailles depuis chez toi sans enseigne, colle une affiche avec ton logo et le nom de ta société sur ton camion (de la pâte à fixe suffit), ouvre le camion sur tes outils, et termine en filmant ton extrait Kbis à l’écran, avec l’adresse et le numéro de la société. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Si la vidéo est refusée plusieurs fois et que Google raccroche au téléphone, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
+   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Si tu travailles depuis chez toi sans enseigne, colle une affiche avec ton logo et le nom de ta société sur ton camion (de la pâte à fixe suffit), ouvre le camion sur tes outils, et termine en filmant ton extrait Kbis à l’écran, avec l’adresse et le numéro de la société. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Au téléphone, insiste jusqu’à avoir quelqu’un : Google peut alors te faire refaire la fiche sans vidéo, puis la valider en quelques jours. Si Google raccroche à chaque fois, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
