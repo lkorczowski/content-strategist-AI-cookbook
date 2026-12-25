@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-25",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -15,7 +15,7 @@
   },
   {
    "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, comment savoir si je suis prêt, et quand la lancer ?",
-   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche."
+   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche. Tu utilises un assistant vocal (comme un « Jarvis ») ? Le mode vocal existe dans la nouvelle version, et tu y reconnectes Gmail et tes tâches planifiées."
   },
   {
    "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
@@ -59,7 +59,7 @@
   },
   {
    "q": "Mon site a été fait par une agence, je paie un contrat de maintenance, ou je cherche où héberger mon site",
-   "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire. Pour l’héberger, pas besoin de payer : Cloudflare Pages est gratuit. Changer d’hébergement ne change pas ton référencement ; seul le contenu de tes pages compte. Demande à ton assistant le tuto pas à pas et bloque 15 à 20 minutes : quelques lignes à copier chez ton fournisseur de domaine et dans Cloudflare, puis retirer les anciennes chez ton ancien hébergeur."
+   "r": "Envoie ton contrat à Louis : ton Everest va l’auditer (ce que l’agence fait vraiment, tes accès à Google Analytics et à ton site, à qui est le nom de domaine). Ne résilie rien et n’arrête aucun prélèvement avant d’en avoir parlé avec Louis. Ensuite, ton Everest peut te faire ton propre site, dont tu es propriétaire. Pour l’héberger, pas besoin de payer : Cloudflare Pages est gratuit, et il met ton site à jour tout seul depuis le dépôt GitHub que tu y relies. Changer d’hébergement ne change pas ton référencement ; seul le contenu de tes pages compte. Demande à ton assistant le tuto pas à pas et bloque 15 à 20 minutes : quelques lignes à copier chez ton fournisseur de domaine et dans Cloudflare, puis retirer les anciennes chez ton ancien hébergeur."
   },
   {
    "q": "Je peux relier ma banque à Claude, ou lui donner mes mots de passe ?",
@@ -99,7 +99,7 @@
   },
   {
    "q": "Je suis bloqué, ou quand a lieu l’appel de groupe ?",
-   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe. Les semaines de fêtes (vendredi 25/12 et 01/01), Louis dit dans le groupe si l’appel est maintenu ou décalé."
+   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe. Les semaines de fêtes, Louis dit dans le groupe si l’appel est maintenu ou décalé : celui du 25/12 est décalé au lundi 28/12 à midi."
   }
  ]
 }
