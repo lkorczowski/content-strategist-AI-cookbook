@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -15,7 +15,7 @@
   },
   {
    "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, comment savoir si je suis prêt, et quand la lancer ?",
-   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche. Tu utilises un assistant vocal (comme un « Jarvis ») ? Le mode vocal existe dans la nouvelle version, et tu y reconnectes Gmail et tes tâches planifiées."
+   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche. Tu utilises un assistant vocal (comme un « Jarvis ») ? Le mode vocal existe dans la nouvelle version, et tu y reconnectes Gmail et tes tâches planifiées. Après l’installation, tu peux garder tes tâches planifiées actuelles : vérifie seulement avec ton assistant qu’aucune ne fait la même chose que le chef de projet."
   },
   {
    "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
@@ -71,7 +71,7 @@
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
-   "r": "Un site mis en ligne par glisser-déposer sur Cloudflare ne change que quand tu le remets en ligne. La solution : relier Cloudflare Pages à ton dépôt GitHub, pour que chaque changement parte en ligne seul, puis une tâche planifiée par mois qui relève la note et met le bloc avis à jour. Ce branchement se fait avec Louis : demande-le-lui."
+   "r": "Un site mis en ligne par glisser-déposer sur Cloudflare ne change que quand tu le remets en ligne. La solution : relier Cloudflare Pages à ton dépôt GitHub, pour que chaque changement parte en ligne seul, puis une tâche planifiée par mois qui relève la note et met le bloc avis à jour. Cette tâche doit lire ta fiche Google dans Chrome : dans l’appli Claude de ton ordinateur, active « Exiger cet ordinateur » pour elle, sinon elle tourne dans le cloud et ne voit pas la fiche. Le branchement Cloudflare se fait avec Louis : demande-le-lui."
   },
   {
    "q": "Mon ordinateur n’est pas toujours allumé, je veux parler à mon assistant depuis mon téléphone, ou la connexion à un site échoue quand je ne suis pas devant l’ordinateur",
