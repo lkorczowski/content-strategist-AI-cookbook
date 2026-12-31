@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -18,8 +18,8 @@
    "r": "C’est un stagiaire. Dis-lui : « trouve une solution toi-même, essaie autrement ». Quand il a réussi, demande-lui d’écrire une compétence (skill) avec la méthode : il ne refera pas les mêmes erreurs."
   },
   {
-   "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, comment savoir si je suis prêt, et quand la lancer ?",
-   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche. Tu utilises un assistant vocal (comme un « Jarvis ») ? Le mode vocal existe dans la nouvelle version, et tu y reconnectes Gmail et tes tâches planifiées. Après l’installation, tu peux garder tes tâches planifiées actuelles : vérifie seulement avec ton assistant qu’aucune ne fait la même chose que le chef de projet."
+   "q": "La nouvelle version des projets Claude, avec un chef de projet : dois-je passer, comment savoir si je suis prêt, quand la lancer, et je ne vois pas « Projects » ?",
+   "r": "Regarde d’abord le tuto de Louis (8 min), puis dis à ton assistant : « lis systeme/PROJETS.md et remplis pilotage/projets-cos.md avec moi ». Il vérifie avec toi les 5 points (installation validée, synchro qui tourne, tu délègues sans refaire derrière, tout est rangé, tu te passes de l’historique) et prévient Louis. N’installe rien avant la réponse de Louis : il te dit aussi quoi faire de tes tâches planifiées actuelles. Quand Louis répond oui (son email ou un devoir « installe-la, tu es prêt » vaut feu vert), ton assistant l’installe avec toi, après le tuto, et coche l’ancienne tâche « attendre le feu vert » ; tu n’as rien d’autre à préparer que la fiche. Tu utilises un assistant vocal (comme un « Jarvis ») ? Le mode vocal existe dans la nouvelle version, et tu y reconnectes Gmail et tes tâches planifiées. Après l’installation, tu peux garder tes tâches planifiées actuelles : vérifie seulement avec ton assistant qu’aucune ne fait la même chose que le chef de projet. Tu ne vois pas « Projects » dans l’onglet Code, ou la page claude.ai/code/projects/browse dit « Page introuvable » ? Ça ne vient pas de ton installation : Anthropic active la fonction compte par compte. Mets l’appli à jour, regarde aussi dans « More » et « Your library », réessaie la page une fois par semaine, et garde d’ici là ton projet actuel et tes tâches planifiées."
   },
   {
    "q": "Mon assistant signe mes emails à ma place, ou oublie de dire que c’est lui qui répond",
