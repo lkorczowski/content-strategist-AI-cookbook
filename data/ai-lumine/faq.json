@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "items": [
   {
    "q": "Claude demande « Autoriser une fois » à chaque action",
@@ -70,8 +70,8 @@
    "r": "Non pour la banque en direct : l’appli bancaire le déconnecte toutes les heures. Relie ta banque à un logiciel de comptabilité, et ton assistant travaille sur ce logiciel. Tes mots de passe vont dans un coffre-fort (Mots de passe d’Apple, Bitwarden…), jamais dans un document : tu pourras partager un accès sans donner le mot de passe."
   },
   {
-   "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ma vidéo de vérification est refusée, ou je n’arrive pas à joindre Google",
-   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Si tu travailles depuis chez toi sans enseigne, colle une affiche avec ton logo et le nom de ta société sur ton camion (de la pâte à fixe suffit), ouvre le camion sur tes outils, et termine en filmant ton extrait Kbis à l’écran, avec l’adresse et le numéro de la société. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Au téléphone, insiste jusqu’à avoir quelqu’un : Google peut alors te faire refaire la fiche sans vidéo, puis la valider en quelques jours. Si Google raccroche à chaque fois, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait."
+   "q": "Ma fiche Google (pour les avis) est « non visible publiquement », ma vidéo de vérification est refusée, je n’arrive pas à joindre Google, ou un lieu à mon nom montre mon adresse perso sur Plans d’Apple",
+   "r": "Google doit d’abord la valider, souvent après une vidéo de vérification ; ne recrée pas la fiche. La vidéo : moins d’une minute, image bien stable, pars d’un repère qui porte un nom (rue, mairie, arrêt de bus), avance jusqu’à ta porte et ton enseigne, puis montre l’intérieur (cartes de visite, tenue, outils). Si tu travailles depuis chez toi sans enseigne, colle une affiche avec ton logo et le nom de ta société sur ton camion (de la pâte à fixe suffit), ouvre le camion sur tes outils, et termine en filmant ton extrait Kbis à l’écran, avec l’adresse et le numéro de la société. Dès qu’elle est validée, préviens Louis et ton assistant prépare les demandes d’avis. Au téléphone, insiste jusqu’à avoir quelqu’un : Google peut alors te faire refaire la fiche sans vidéo, puis la valider en quelques jours. Si Google raccroche à chaque fois, écris plutôt : formulaire d’aide de Google Business Profile (« Contacter l’assistance » depuis l’aide de ta fiche), en joignant tes captures et le nom de ta fiche. Note le blocage dans pilotage/demandes.md : un devoir bloqué et signalé compte comme fait. Sur Plans d’Apple, un lieu à ton nom peut apparaître tout seul (repris d’un annuaire), parfois avec l’adresse de chez toi : revendique-le avec Apple Business Connect (c’est toi qui te connectes) pour corriger la fiche, ou utilise « Signaler un problème » dans Plans."
   },
   {
    "q": "La note et les avis Google affichés sur mon site ne se mettent pas à jour tout seuls",
@@ -82,8 +82,8 @@
    "r": "L’assistant travaille sur l’ordinateur : s’il est éteint ou en veille, rien ne part. Laisse-le allumé et branché, et demande à ton assistant de régler la veille sur « Jamais » quand il est sur secteur. Ensuite tu lui parles depuis le projet Everest de l’appli sur ton téléphone ; s’il demande un dossier, choisis le dossier Claude qui contient ton dossier everest. Une connexion à un site (identifiant et mot de passe) se fait devant l’ordinateur : connecte-toi une fois toi-même dans Chrome, la session reste ouverte, puis relance la demande depuis ton téléphone."
   },
   {
-   "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, ou GitHub « non connecté »",
-   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée."
+   "q": "Claude ouvre GitHub Desktop, la sauvegarde semble arrêtée, une fenêtre « GitHub, Select an account » revient sans cesse, ou GitHub « non connecté »",
+   "r": "Dis à ton assistant « vérifie mon installation et ma synchro » : il passe par l’onglet Code de l’appli Claude, regarde la dernière sauvegarde et la relance. Tu peux désinstaller GitHub Desktop. Le message « GitHub non connecté » vient des sessions dans le cloud : relie GitHub dans Personnaliser, Connecteurs ; l’alerte orange « Vérifier l’état du dépôt » peut être ignorée. Si la fenêtre « Select an account » revient, ou si plus rien n’arrive sur GitHub sans aucun message d’erreur, c’est souvent que deux comptes GitHub sont enregistrés sur le PC : dis à ton assistant, depuis l’onglet Code, « mets mon identifiant GitHub dans l’adresse du dépôt, relance la synchro et vérifie que mes sauvegardes arrivent ». Redémarre ensuite le PC."
   },
   {
    "q": "Une fenêtre noire s’ouvre toute seule toutes les 10 minutes sur mon PC",
@@ -99,7 +99,7 @@
   },
   {
    "q": "Je suis bloqué, ou quand a lieu l’appel de groupe ?",
-   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe. Les semaines de fêtes, Louis dit dans le groupe si l’appel est maintenu ou décalé. Le vendredi 1er janvier est férié : Louis dit dans le groupe si l’appel est maintenu ou décalé."
+   "r": "Pose ta question dans le groupe WhatsApp des Illuminés : la réponse sert à tout le monde, et ton assistant peut aussi noter le problème dans pilotage/demandes.md, que Louis lit. Bloqué plus d’une journée : prends un créneau avec Louis (lien dans le groupe WhatsApp). L’appel de groupe a lieu chaque vendredi à 12 h 05, 20 à 25 minutes en visio ; tu ne peux pas venir, préviens avant dans le groupe. Un vendredi férié, l’appel est décalé : Louis le dit dans le groupe. Celui du vendredi 1er janvier a lieu le lundi 4 janvier à midi."
   }
  ]
 }
